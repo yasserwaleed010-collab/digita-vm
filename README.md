@@ -35,7 +35,7 @@ VirtualBox ليس محاكيًا عامًا لمعمارية CPU. جهاز ARM �
 
 ```bash
 cd digita-vm
-./scripts/run.sh
+bash scripts/run.sh
 ```
 
 يفتح التطبيق على `http://127.0.0.1:5173`. عند التشغيل الأول يثبّت npm حزم الواجهة داخل `frontend/node_modules`.
